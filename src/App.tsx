@@ -2,7 +2,7 @@ import {useState} from 'react';
 import './App.css';
 import {Todolist} from './Todolist';
 
-export type FilterValuesType = "all" | "active" | "completed";
+export type FilterValuesType = "all" | "active" | "completed" | "deleted";
 
 export const App = ()=> {
   let [tasks, setTasks] = useState([
@@ -27,6 +27,9 @@ export const App = ()=> {
   }
   if (filter === "completed") {
     tasksForTodolist = tasks.filter(t => t.isDone);
+  }
+  if (filter === "deleted") {
+        tasksForTodolist = [];
   }
 
   function changeFilter(value: FilterValuesType) {
