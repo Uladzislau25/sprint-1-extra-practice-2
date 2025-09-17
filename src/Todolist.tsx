@@ -40,6 +40,7 @@ export const Todolist = (props: PropsType)=> {
         Completed
       </button>
     </div>
+      <button onClick={()=>{}}>Delete all tasks</button>
   </div>
 }
 
